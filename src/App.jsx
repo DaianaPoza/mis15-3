@@ -18,6 +18,7 @@ import Reveal from "./componentes/reveal/Reveal";
 function App() {
   return (
     <>
+    <div className="body">
       <Header />
        <Reveal>
       <CuentaRegresiva /></Reveal>
@@ -34,7 +35,9 @@ function App() {
       <Confirmacion /></Reveal>
       <Reveal>
       <Footer /></Reveal>
+       </div>
     </>
+   
   );
 }
 
